@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="APlace">
+  <rect width="64" height="64" rx="12" fill="#0b0f0b"/>
+  <g transform="translate(12 12)">
+    <rect x="0"  y="0"  width="12" height="12" fill="#02BE01"/>
+    <rect x="14" y="0"  width="12" height="12" fill="#94E044"/>
+    <rect x="28" y="0"  width="12" height="12" fill="#00D3DD"/>
+    <rect x="0"  y="14" width="12" height="12" fill="#0083C7"/>
+    <rect x="14" y="14" width="12" height="12" fill="#E5D900"/>
+    <rect x="28" y="14" width="12" height="12" fill="#02BE01"/>
+    <rect x="0"  y="28" width="12" height="12" fill="#E50000"/>
+    <rect x="14" y="28" width="12" height="12" fill="#CF6EE4"/>
+    <rect x="28" y="28" width="12" height="12" fill="#94E044"/>
+  </g>
+</svg>
