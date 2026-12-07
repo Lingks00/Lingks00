@@ -111,6 +111,31 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <a href="projects/portal-world.md"><img src="assets/portal-world/third-person.png" alt="Portal World" /></a>
+    </td>
+    <td width="55%" valign="top">
+      <h3><img src="assets/portal-world/logo.svg" width="22" /> <a href="projects/portal-world.md">Portal World</a></h3>
+      <p>A <b>Three.js 3D hub world</b>: walk an animated avatar around a floating island and <b>step through portals into games</b>.</p>
+      <ul>
+        <li>Modular engine on Three.js: orchestrator, game loop, renderer and event system</li>
+        <li>Character finite-state machine (idle / walk / run / dance) with animation cross-fades</li>
+        <li>Four camera modes (third-person, first-person, helicopter, free) with eased transitions</li>
+        <li>Interactive portals: raycast hover, emissive glow and redirect into each game</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" />
+      </p>
+      <p><a href="projects/portal-world.md"><b>Read the case study →</b></a><br/>
+      <sub>🔒 Built at AInt Games. The source is in a private repo; a code walkthrough is available on request.</sub></p>
+    </td>
+  </tr>
+</table>
+
 <!-- More projects will be added here -->
 
 ---
