@@ -83,7 +83,7 @@ On top of that sits **RAG Studio**, a five-stage pipeline for document intellige
   </tr>
 </table>
 
-<sub>Screenshots use sample data and a documentation IP address (192.0.2.x).</sub>
+<sub>Screenshots use sample data.</sub>
 
 ---
 
