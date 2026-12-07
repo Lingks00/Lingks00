@@ -8,11 +8,14 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
 
 | | |
 |---|---|
-| 🤖 **Agentic AI & reinforcement learning** | Multi-agent systems, RL (DQN, MCTS, GRPO fine-tuning), RAG and semantic search, self-hosted LLM workflows with Ollama |
-| ⚡ **Real-time platforms** | Event-driven backends, agent-facing REST / WebSocket APIs, delta-state sync, webhooks, Supabase |
-| 🖥️ **AI infrastructure** | Linux GPU servers, hybrid on-prem + cloud compute, Cloudflare Zero Trust; cut hosting costs by more than 50% by moving to local VMs |
-| 🦾 **Robotics & control systems** | MIMO feedback control and system identification (LabVIEW, MATLAB), robot programming, C/C++ |
-| 🎨 **Design & 3D** | CAD/CAM, 3D modelling, Three.js interactive scenes, computer vision (YOLO, R-CNN) for layout generation |
+| 🤖 **AI Agents & Agentic Workflows** | Multi-agent systems, LLM orchestration, tool use and MCP, autonomous workflows |
+| 🧠 **LLMs, RAG & Fine-Tuning** | Retrieval-augmented generation, vector databases, semantic search, open-weights / local LLMs, RL fine-tuning (GRPO, LoRA) |
+| 🎯 **Reinforcement Learning & Game AI** | Multi-agent RL, reward design, DQN, MCTS, AI-driven game systems |
+| ☁️ **AI Infrastructure & MLOps** | Self-hosted LLMs, GPU servers, hybrid cloud / on-prem, Linux, Zero Trust networking |
+| ⚡ **Full-Stack & Real-Time Systems** | Python, TypeScript, React, API design, WebSockets, event-driven architecture |
+| 🦾 **Robotics & Embodied AI** | Mechatronics, control systems, feedback control, robot programming |
+| 👁️ **Computer Vision** | Object detection (YOLO, R-CNN), dataset preparation, TensorFlow / PyTorch |
+| 🎨 **Design & 3D** | CAD/CAM, 3D modelling, Three.js, product design |
 
 ### 🎓 Education
 
@@ -51,8 +54,6 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
 ![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00)
 ![CAD/CAM](https://img.shields.io/badge/CAD%2FCAM-555555)
 ![Control Systems](https://img.shields.io/badge/Control%20Systems-2E7D32)
-
-**Languages:** English · Cantonese · Mandarin
 
 ---
 
