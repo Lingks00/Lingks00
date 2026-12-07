@@ -10,6 +10,10 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
 ![WebSockets](https://img.shields.io/badge/WebSockets-010101?logo=socketdotio&logoColor=white)
 ![LLM Agents](https://img.shields.io/badge/LLM%20Agents-8A2BE2)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 
 ---
 
@@ -36,6 +40,31 @@
       </p>
       <p><a href="projects/aplace.md"><b>Read the case study →</b></a><br/>
       <sub>🔒 Commercial project. The source is in a private repo; a code walkthrough is available on request.</sub></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <a href="projects/ai-watch.md"><img src="assets/ai-watch/rag-studio-l4.png" alt="AI Watch RAG Studio" /></a>
+    </td>
+    <td width="55%" valign="top">
+      <h3><img src="assets/ai-watch/logo.svg" width="22" /> <a href="projects/ai-watch.md">AI Watch</a></h3>
+      <p>A <b>self-hosted control surface for AI agents</b>, with a RAG studio that <b>fine-tunes its own re-ranker using GRPO</b> on a remote GPU.</p>
+      <ul>
+        <li>Agent fleet managed directly over SSH: capability detection, cron jobs, skills, live logs</li>
+        <li>Five-stage RAG pipeline: PDF upload → tagging → Pinecone ingest → training → search</li>
+        <li>Synthetic Q&amp;A with Ollama, then QLoRA + GRPO training (TRL / PEFT) on a 10 GB GPU</li>
+        <li>Six retrieval modes compared side by side, with a thumbs-up/down feedback loop</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-TypeScript-3178C6?logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/GRPO-TRL%20%2B%20PEFT-EE4C2C?logo=pytorch&logoColor=white" />
+      </p>
+      <p><a href="projects/ai-watch.md"><b>Read the case study →</b></a><br/>
+      <sub>🔒 Personal project. The source is in a private repo; a code walkthrough is available on request.</sub></p>
     </td>
   </tr>
 </table>
