@@ -18,9 +18,9 @@ A browser-based game portal built on a modular engine: a character state machine
 
 🔒 *The source code is in a private repository. A code walkthrough is available on request.*
 
-<img src="../assets/portal-world/third-person.png" alt="Third-person view of the avatar on the floating island at sunset" width="100%" />
+<img src="../assets/portal-world/portal.png" alt="The avatar facing a stone portal on the floating island" width="100%" />
 
-<sub>Third-person camera: the avatar on the floating island, with the camera panel on the right.</sub>
+<sub>The avatar facing a portal: click it to step into a game.</sub>
 
 </div>
 

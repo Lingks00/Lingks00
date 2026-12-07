@@ -114,7 +114,7 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
 <table>
   <tr>
     <td width="45%" valign="top">
-      <a href="projects/portal-world.md"><img src="assets/portal-world/third-person.png" alt="Portal World" /></a>
+      <a href="projects/portal-world.md"><img src="assets/portal-world/portal.png" alt="Portal World" /></a>
     </td>
     <td width="55%" valign="top">
       <h3><img src="assets/portal-world/logo.svg" width="22" /> <a href="projects/portal-world.md">Portal World</a></h3>
