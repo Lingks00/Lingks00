@@ -4,9 +4,9 @@
 
 # AI Watch
 
-**A self-hosted control surface for AI agents, with a RAG studio that trains its own re-ranker.**
+**A self-hosted systems control surface for AI agents, MCP servers, machines and data stores, with a RAG studio that trains its own re-ranker.**
 
-Manage agent servers over SSH, schedule and monitor their jobs, and build retrieval pipelines end to end: from PDF upload to a GRPO-fine-tuned model that you can compare against standard RAG.
+One dashboard to set up and run your infrastructure: connect servers over SSH, manage any agent and its MCP servers, browse your Supabase and Pinecone data, and build retrieval pipelines end to end, from PDF upload to a GRPO-fine-tuned model compared against standard RAG.
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -41,7 +41,7 @@ Manage agent servers over SSH, schedule and monitor their jobs, and build retrie
 
 ## Overview
 
-AI Watch started as a dashboard for a news-monitoring agent and grew into a general **control surface for self-hosted AI agents** (Hermes, OpenClaw, or custom) running on remote GPU boxes.
+AI Watch started as a dashboard for a single news-monitoring agent and grew into a general **systems control surface**: one place to set up, run and inspect everything an AI stack is made of. That means **agents** of any type (Hermes, OpenClaw or custom), the **MCP servers** they use, the **machines** they run on, and the **data stores** behind them (Supabase, Pinecone).
 
 The backend talks to every machine **directly over SSH**: no agent-side daemon, no proxy. It detects what's installed (GPU, Ollama models, agent binaries and config), reads and edits the agent's cron jobs and skills, tails its logs, and can run jobs on demand.
 
@@ -53,7 +53,8 @@ On top of that sits **RAG Studio**, a five-stage pipeline for document intellige
 
 | | |
 |---|---|
-| 🖥️ **Fleet management over SSH** | Add-server wizard, connection test, capability detection (GPU, Ollama models, agent binary and paths), multiple agents per machine |
+| 🖥️ **Server setup over SSH** | Add-server wizard, connection test, capability detection (GPU, Ollama models, agent binaries and paths), several systems per machine |
+| 🤖 **Any agent, plus MCP servers** | Agent-agnostic data model (Hermes, OpenClaw, custom); view and edit each agent's config, sub-agents and MCP servers |
 | ⏱️ **Agent jobs & cron** | View and edit agent cron jobs, run any job on demand, per-job output history, Telegram / Discord notify channels |
 | 🧩 **Skills & agent config** | Browse and edit agent skills and `config.yaml` remotely |
 | 📜 **Live logs & health** | Streaming agent log, CPU / memory / disk / uptime, Supabase connectivity |
@@ -62,7 +63,8 @@ On top of that sits **RAG Studio**, a five-stage pipeline for document intellige
 | 🎯 **GRPO fine-tuning** | Synthetic Q&A generation with Ollama, QLoRA + GRPO training via TRL on the remote GPU, versioned adapters with NDCG / MRR |
 | 🔀 **Six retrieval modes** | Normal, Nexus, RL-PPO, RL-GRPO, self-evolving and Pinecone Assistant, each with its own scoring signals |
 | 👍 **Feedback loop** | Thumbs up / down on results flows back into the training set for the next GRPO run |
-| 🗄️ **Multi-account data tabs** | Register several Supabase projects and Pinecone accounts; credentials stay server-side |
+| 🗄️ **Data setups** | Register several Supabase projects and Pinecone accounts, browse tables row by row, inspect index namespaces and run vector searches; credentials stay server-side |
+| 🧪 **Demo Mode** | RAG Studio, Supabase and Pinecone pages ship with sample data so every screen can be explored without real accounts |
 
 ---
 
@@ -78,12 +80,16 @@ On top of that sits **RAG Studio**, a five-stage pipeline for document intellige
     <td width="50%"><img src="../assets/ai-watch/manage-servers.png" alt="Manage servers" /><br/><sub><b>Manage Servers:</b> SSH connection and detected capabilities</sub></td>
   </tr>
   <tr>
+    <td width="50%"><img src="../assets/ai-watch/supabase-demo.png" alt="Supabase browser" /><br/><sub><b>Supabase:</b> projects, tables and rows (sample game backend)</sub></td>
+    <td width="50%"><img src="../assets/ai-watch/pinecone-demo.png" alt="Pinecone browser" /><br/><sub><b>Pinecone:</b> indexes, namespaces and vector search (fictional compliance corpus)</sub></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="../assets/ai-watch/rag-studio-l35.png" alt="GRPO pipeline studio" /><br/><sub><b>RAG Studio L3.5:</b> GRPO pipeline config</sub></td>
-    <td width="50%"><img src="../assets/ai-watch/rag-studio-l4.png" alt="RAG search compare" /><br/><sub><b>RAG Studio L4:</b> GRPO vs normal RAG results</sub></td>
+    <td width="50%"><img src="../assets/ai-watch/lock.png" alt="Lock screen" /><br/><sub><b>Lock screen:</b> systems control entry point</sub></td>
   </tr>
 </table>
 
-<sub>Screenshots use sample data.</sub>
+<sub>Screenshots use sample data. The "reg-intel" examples are fictional (the Isle of Corval and its regulator do not exist).</sub>
 
 ---
 
@@ -94,13 +100,13 @@ flowchart LR
     UI["React + Vite dashboard<br/>(TypeScript)"]
 
     subgraph API["FastAPI backend"]
-        R["Routers<br/>system · jobs · cron · skills · agents<br/>logs · run · servers · systems · rag · grpo"]
+        R["Routers<br/>system · jobs · cron · skills · agents<br/>logs · run · servers · systems<br/>data · rag · grpo"]
         SSH["SSH layer (asyncssh)<br/>connection pool · SFTP"]
         RAG["RAG services<br/>ingest · 6 query modes · grounding"]
     end
 
     subgraph Box["Remote GPU server(s)"]
-        AG["AI agent<br/>(Hermes / OpenClaw)"]
+        AG["AI agents + MCP servers<br/>(Hermes / OpenClaw / custom)"]
         OL["Ollama<br/>local models"]
         TR["GRPO train / infer<br/>TRL + PEFT + QLoRA"]
     end
@@ -120,7 +126,7 @@ flowchart LR
     TR -->|versions, metrics| SB
 ```
 
-**Data model in one line:** `aiwatch_servers` = a machine (SSH credentials, GPU, Ollama); `aiwatch_systems` = an agent instance on that machine (binary, paths, model). 
+**Data model in one line:** `aiwatch_servers` = a machine (SSH credentials, GPU, Ollama); `aiwatch_systems` = an agent instance on that machine (binary, paths, model).
 
 ---
 
@@ -146,7 +152,7 @@ Why GRPO: it scores a *group* of candidate answers against each other, so it nee
 | Backend | Python, FastAPI, Uvicorn, asyncssh, httpx, psutil |
 | Data | Supabase (PostgreSQL, Storage), Pinecone (vector index + Assistant) |
 | ML | Ollama (generation), Hugging Face Transformers, TRL (GRPO), PEFT (LoRA), bitsandbytes (4-bit) |
-| Agents | Hermes, OpenClaw |
+| Agents | Agent-agnostic: Hermes, OpenClaw, custom agents and their MCP servers |
 | Deployment | Linux VPS, Caddy reverse proxy |
 
 ---
