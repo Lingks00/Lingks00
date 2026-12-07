@@ -1,19 +1,58 @@
 # Hi, I'm Ryan (Lau Ling Kei) 👋
 
-**Full-stack & AI engineer.** I build real-time systems, AI-agent platforms and the tooling around them, from the database schema up to the UI.
+**AI systems & robotics engineer.** I build multi-agent AI platforms, real-time game systems and the infrastructure that runs them, with a foundation in mechatronics, control systems and design.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?logo=socketdotio&logoColor=white)
-![LLM Agents](https://img.shields.io/badge/LLM%20Agents-8A2BE2)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000)
+Currently **AI Game Researcher at AInt Games** (2024–present), where I lead the architecture of real-time agent platforms and a self-hosted AI stack. My background is engineering: I built a MIMO feedback controller for a 3-DOF helicopter rig, programmed a Temi service robot, and work in CAD/CAM and 3D modelling. I like working where software meets the physical world.
+
+### 🧭 What I do
+
+| | |
+|---|---|
+| 🤖 **Agentic AI & reinforcement learning** | Multi-agent systems, RL (DQN, MCTS, GRPO fine-tuning), RAG and semantic search, self-hosted LLM workflows with Ollama |
+| ⚡ **Real-time platforms** | Event-driven backends, agent-facing REST / WebSocket APIs, delta-state sync, webhooks, Supabase |
+| 🖥️ **AI infrastructure** | Linux GPU servers, hybrid on-prem + cloud compute, Cloudflare Zero Trust; cut hosting costs by more than 50% by moving to local VMs |
+| 🦾 **Robotics & control systems** | MIMO feedback control and system identification (LabVIEW, MATLAB), robot programming, C/C++ |
+| 🎨 **Design & 3D** | CAD/CAM, 3D modelling, Three.js interactive scenes, computer vision (YOLO, R-CNN) for layout generation |
+
+### 🎓 Education
+
+- **MSc (Eng) Innovative Design Technology**, The University of Hong Kong (2022–2023)
+- **BEng Mechatronic and Robotic Engineering**, The University of Sheffield (2019–2022)
+
+### 🛠️ Tech
+
+**AI / ML** &nbsp;
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000)
+![LLM Agents](https://img.shields.io/badge/LLM%20Agents-8A2BE2)
+
+**Software** &nbsp;
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?logo=cplusplus&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white)
+
+**Backend & infra** &nbsp;
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?logo=socketdotio&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
+
+**Engineering & design** &nbsp;
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8)
+![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00)
+![CAD/CAM](https://img.shields.io/badge/CAD%2FCAM-555555)
+![Control Systems](https://img.shields.io/badge/Control%20Systems-2E7D32)
+
+**Languages:** English · Cantonese · Mandarin
 
 ---
 
