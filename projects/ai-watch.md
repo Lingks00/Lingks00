@@ -18,7 +18,7 @@ One dashboard to set up and run your infrastructure: connect servers over SSH, m
 
 *Built by **Lau Ling Kei**.*
 
-🔒 *The source code is in a private repository. A code walkthrough is available on request.*
+💻 **Source code:** [github.com/Lingks00/AI_Watch](https://github.com/Lingks00/AI_Watch) (public, view-only licence)
 
 <img src="../assets/ai-watch/rag-studio-l4.png" alt="RAG Studio: GRPO vs normal RAG search" width="100%" />
 

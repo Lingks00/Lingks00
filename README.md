@@ -65,8 +65,8 @@
         <img src="https://img.shields.io/badge/React-TypeScript-3178C6?logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/GRPO-TRL%20%2B%20PEFT-EE4C2C?logo=pytorch&logoColor=white" />
       </p>
-      <p><a href="projects/ai-watch.md"><b>Read the case study →</b></a><br/>
-      <sub>🔒 Personal project. The source is in a private repo; a code walkthrough is available on request.</sub></p>
+      <p><a href="projects/ai-watch.md"><b>Read the case study →</b></a> &nbsp;·&nbsp; <a href="https://github.com/Lingks00/AI_Watch"><b>View the code →</b></a><br/>
+      <sub>💻 Personal project. Source is public under a view-only licence.</sub></p>
     </td>
   </tr>
 </table>
