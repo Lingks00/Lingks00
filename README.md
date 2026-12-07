@@ -55,6 +55,7 @@
       <ul>
         <li>Any agent (Hermes, OpenClaw, custom) and its MCP servers, managed directly over SSH: setup, jobs, skills, live logs</li>
         <li>Data setups in one place: browse Supabase tables and Pinecone indexes, run vector searches</li>
+        <li>Supports Linux servers over SSH, NVIDIA GPUs, Ollama, Hermes, OpenClaw, custom agents, Supabase and Pinecone</li>
         <li>Five-stage RAG pipeline: PDF upload → tagging → Pinecone ingest → training → search</li>
         <li>Synthetic Q&amp;A with Ollama, then QLoRA + GRPO training (TRL / PEFT) on a 10 GB GPU</li>
         <li>Six retrieval modes compared side by side, with a thumbs-up/down feedback loop</li>

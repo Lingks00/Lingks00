@@ -32,6 +32,7 @@ One dashboard to set up and run your infrastructure: connect servers over SSH, m
 
 - [Overview](#overview)
 - [Features](#features)
+- [What it supports](#what-it-supports)
 - [Screenshots](#screenshots)
 - [Architecture](#architecture)
 - [The RAG Studio pipeline](#the-rag-studio-pipeline)
@@ -65,6 +66,26 @@ On top of that sits **RAG Studio**, a five-stage pipeline for document intellige
 | 👍 **Feedback loop** | Thumbs up / down on results flows back into the training set for the next GRPO run |
 | 🗄️ **Data setups** | Register several Supabase projects and Pinecone accounts, browse tables row by row, inspect index namespaces and run vector searches; credentials stay server-side |
 | 🧪 **Demo Mode** | RAG Studio, Supabase and Pinecone pages ship with sample data so every screen can be explored without real accounts |
+
+---
+
+## What it supports
+
+AI Watch is built to **help set up and run** the pieces of a self-hosted AI stack, not just display them.
+
+| Area | Supported | What AI Watch does |
+|---|---|---|
+| **Servers** | Any **Linux** machine reachable over **SSH** (Ubuntu / Debian VPS, home GPU box, cloud VM) | Add-server wizard, connection test, one-click capability detection, several agent systems per machine |
+| **GPUs** | **NVIDIA** (via `nvidia-smi`) | Detects the card and checks free VRAM before training or inference |
+| **Local models** | **Ollama** | Detects the Ollama endpoint and installed models; uses them for synthetic data generation and as a direct-inference option in the model picker |
+| **Agents** | **Hermes**, **OpenClaw**, **custom agents / scripts** | Detects Hermes binary, version, config, cron, logs and skills; registers OpenClaw and custom agents by binary and log path; edit config, sub-agents, jobs and skills |
+| **MCP servers** | Any MCP server listed in an agent's config | Shows each agent's configured MCP servers alongside its models and sub-agents |
+| **Scheduling** | Agent cron jobs | Create, edit and run jobs on demand; per-run output and history |
+| **Notifications** | **Telegram**, **Discord** (through the agent's platform config) | Choose notify channels per job; delivery success tracked in the run log |
+| **Databases** | **Supabase** (PostgreSQL + Storage), multiple projects | Browse tables and rows; stores app state, documents and training data |
+| **Vector stores** | **Pinecone** (indexes + Assistant), multiple accounts | Inspect indexes and namespaces, run vector searches, ingest documents |
+| **Model training** | **Hugging Face** models, **PyTorch** (CUDA 12.1), **TRL**, **PEFT**, **bitsandbytes** | One-click GRPO environment setup on the remote server (venv + packages), QLoRA training and versioned LoRA adapters |
+| **Deployment** | **Caddy** reverse proxy, **FastAPI / Uvicorn** | Production Caddyfile template and setup scripts for Windows, macOS and Linux |
 
 ---
 
