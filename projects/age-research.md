@@ -8,8 +8,8 @@
   **Can a personality test be *played* instead of filled in?**
 
   <table><tr>
-    <td><img src="../assets/age-research/itf-logo.png" height="64" alt="Innovation and Technology Fund" /></td>
-    <td>Funded by the<br/><b>Innovation and Technology Fund (ITF)</b><br/><sub>Innovation and Technology Commission, HKSAR Government · Research Talent Hub</sub></td>
+    <td><img src="../assets/age-research/itc-wordmark.jpg" height="56" alt="Innovation and Technology Commission" /></td>
+    <td>Funded by the<br/><b>Innovation and Technology Fund (ITF)</b><br/><sub>HKSAR Government · Research Talent Hub</sub></td>
   </tr></table>
 
   <img src="https://img.shields.io/badge/Status-Ongoing_·_paper_in_preparation-6D28D9" />
