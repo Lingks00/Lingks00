@@ -1,56 +1,54 @@
 <div align="center">
   <img src="../assets/age-research/logo.svg" width="72" alt="AGE logo" />
 
-  # AGE Research
+  # AGE: Assessment Game Environments
 
-  **Assessment Game Environments: can a personality test be *played* instead of filled in?**
+  ### 🏛️ Government-funded AI research project at AInt Games
 
-  Research code for turning personality assessments (MBTI, Big Five) into games, using **LLM agents primed with personality archetypes** as the first test population.<br/>
-  Questionnaire scoring, game environments and validation tooling in one repo.
+  **Can a personality test be *played* instead of filled in?**
 
+  <img src="https://img.shields.io/badge/Funded_by-Innovation_and_Technology_Fund_(ITF),_HKSAR-C8102E" />
+  <img src="https://img.shields.io/badge/Status-Ongoing_·_paper_in_preparation-6D28D9" />
+
+  <img src="https://img.shields.io/badge/LLM_Agents-1C3C3C?logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Psychometrics-Big_Five_·_MBTI-0EA5E9" />
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI_Embeddings-412991?logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" />
 
-  <sub>🔒 Research project at AInt Games. The source is in a private repo; a code walkthrough is available on request.</sub><br/><br/>
-
-  *Developed at **AInt Games** by **Lau Ling Kei** and **Stephen Tsang**. ITF-funded research, 2025–present.*
+  *Developed at **AInt Games** by **Lau Ling Kei** and **Stephen Tsang**, 2025–present.*<br/>
+  <sub>🔒 The source is in a private repo; a code walkthrough is available on request.</sub>
 
   <img src="../assets/age-research/age-overview.png" alt="AGE research design" width="900" />
 </div>
 
 ---
 
+## At a glance
+
+<table>
+  <tr><td width="22%">🎯 <b>Hypothesis</b></td><td>Turning traditional assessments into <b>game environments</b> can <b>improve the quality and depth of the data and participant engagement, without compromising validity</b>.</td></tr>
+  <tr><td>🧬 <b>Approach</b></td><td><b>LLM agents primed with personality archetypes</b> act as a first, controlled test population. Each archetype is measured twice, by <b>questionnaire</b> and by <b>behaviour in games</b>, and the two are cross-validated.</td></tr>
+  <tr><td>🚀 <b>Expected outcomes</b></td><td>Game-based assessments that <b>match or beat questionnaires</b>, and a <b>scalable model</b> for building them across <b>education and recruitment</b>.</td></tr>
+  <tr><td>🏛️ <b>Funding</b></td><td><b>Hong Kong Innovation and Technology Fund (ITF)</b>, Research Talent Hub. I hold the funded <b>Gaming AI Researcher</b> post.</td></tr>
+  <tr><td>📍 <b>Status</b></td><td>Ongoing; results are unpublished and a paper is in preparation.</td></tr>
+</table>
+
+
+---
+
 ## Contents
-- [Overview](#overview)
 - [Funding and role](#funding-and-role)
 - [Hypotheses](#hypotheses)
 - [Workflow and method](#workflow-and-method)
 - [How archetype priming works](#how-archetype-priming-works)
 - [Expected outcomes](#expected-outcomes)
-- [What's in this repo](#what-was-built)
+- [What was built](#what-was-built)
 - [Validation methods](#validation-methods)
 - [Early findings (qualitative)](#early-findings-qualitative)
 - [Architecture](#architecture)
 - [Tech stack](#tech-stack)
-
----
-
-## Overview
-
-Personality questionnaires are easy to give but easy to game: people answer how they *think* they should, get bored, or cluster around the middle of the scale. **AGE** asks whether the same traits can be measured from **what someone does in a game**, without losing validity.
-
-Before involving people, the project uses **LLM agents as a controlled test population**. Each agent is primed with an *archetype* (a narrative persona with a predicted Big Five / MBTI profile). The same archetype is then measured two ways:
-
-1. **Self-report:** the agent answers established questionnaires (IPIP-NEO-120, OEJTS, MBTI-style items).
-2. **Behaviour:** the agent plays game environments (dilemma scenes, an RPG "gauntlet", trust games, a live multi-agent canvas).
-
-If both agree, that supports both the game-based assessment and the priming method. Where they diverge shows where priming breaks down under game pressure. The Connect 4 and Cows vs Aliens projects were the RL sandboxes used to build and test the agent and game pipeline.
 
 ---
 
