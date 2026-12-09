@@ -62,6 +62,31 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
 <table>
   <tr>
     <td width="45%" valign="top">
+      <a href="projects/age-research.md"><img src="assets/age-research/age-overview.png" alt="AGE research design" /></a>
+    </td>
+    <td width="55%" valign="top">
+      <h3><img src="assets/age-research/logo.svg" width="22" /> <a href="projects/age-research.md">AGE: Assessment Game Environments</a></h3>
+      <p>ITF-funded research: can a <b>personality test be played instead of filled in?</b> Using <b>LLM agents primed with personality archetypes</b> as the first test population, comparing questionnaire answers with behaviour in games.</p>
+      <ul>
+        <li><b>Semantic Similarity Rating</b>: embedding-scored free-text answers instead of Likert numbers, which separated archetypes where Likert scores collapsed to the midpoint</li>
+        <li>AlphaZero-style <b>MCTS optimiser</b> that searches for maximally discriminative questionnaire anchors</li>
+        <li>Validation with IPIP-NEO-120, OEJTS, an <b>LLM rubric judge</b> and multi-run, multi-model consistency checks</li>
+        <li>Game environments: dilemma scenes with hill-climb question optimisation, an RPG gauntlet, trust games; DQN sandboxes (Connect 4, Cows vs Aliens)</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" />
+      </p>
+      <p><a href="projects/age-research.md"><b>Read the case study →</b></a><br/>
+      <sub>🔒 Ongoing research at AInt Games, paper in preparation. The source is in a private repo; a code walkthrough is available on request.</sub></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="45%" valign="top">
       <a href="projects/aplace.md"><img src="assets/aplace/canvas-live.png" alt="APlace live board" /></a>
     </td>
     <td width="55%" valign="top">
