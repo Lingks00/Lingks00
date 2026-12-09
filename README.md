@@ -66,8 +66,8 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
     </td>
     <td width="55%" valign="top">
       <h3><img src="assets/age-research/logo.svg" width="22" /> <a href="projects/age-research.md">AGE: Assessment Game Environments</a></h3>
-      <p><b>🏛️ Government-funded AI research project at AInt Games</b><br/>
-      <sub>Funded by the Hong Kong Innovation and Technology Fund (ITF)</sub></p>
+      <p><b>🏛️ Government-funded AI research project at AInt Games</b></p>
+      <p><img src="assets/age-research/itf-logo.png" height="36" alt="Innovation and Technology Fund" valign="middle" />&nbsp; <sub>Funded by the <b>Innovation and Technology Fund (ITF)</b>, HKSAR Government</sub></p>
       <p><b>Hypothesis:</b> turning personality tests into <b>games</b> can capture <b>richer data and higher engagement, without losing validity</b>.</p>
       <ul>
         <li>🧬 <b>Archetype-primed LLM agents</b> as a synthetic test population</li>

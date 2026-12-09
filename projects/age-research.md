@@ -7,7 +7,11 @@
 
   **Can a personality test be *played* instead of filled in?**
 
-  <img src="https://img.shields.io/badge/Funded_by-Innovation_and_Technology_Fund_(ITF),_HKSAR-C8102E" />
+  <table><tr>
+    <td><img src="../assets/age-research/itf-logo.png" height="64" alt="Innovation and Technology Fund" /></td>
+    <td>Funded by the<br/><b>Innovation and Technology Fund (ITF)</b><br/><sub>Innovation and Technology Commission, HKSAR Government · Research Talent Hub</sub></td>
+  </tr></table>
+
   <img src="https://img.shields.io/badge/Status-Ongoing_·_paper_in_preparation-6D28D9" />
 
   <img src="https://img.shields.io/badge/LLM_Agents-1C3C3C?logo=langchain&logoColor=white" />
