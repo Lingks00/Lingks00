@@ -28,6 +28,11 @@
 
 ## Contents
 - [Overview](#overview)
+- [Funding and role](#funding-and-role)
+- [Hypotheses](#hypotheses)
+- [Workflow and method](#workflow-and-method)
+- [How archetype priming works](#how-archetype-priming-works)
+- [Expected outcomes](#expected-outcomes)
 - [What's in this repo](#what-was-built)
 - [Validation methods](#validation-methods)
 - [Early findings (qualitative)](#early-findings-qualitative)
@@ -46,6 +51,79 @@ Before involving people, the project uses **LLM agents as a controlled test popu
 2. **Behaviour:** the agent plays game environments (dilemma scenes, an RPG "gauntlet", trust games, a live multi-agent canvas).
 
 If both agree, that supports both the game-based assessment and the priming method. Where they diverge shows where priming breaks down under game pressure. The Connect 4 and Cows vs Aliens projects were the RL sandboxes used to build and test the agent and game pipeline.
+
+---
+
+## Funding and role
+
+AGE is funded by the **Hong Kong Innovation and Technology Fund (ITF)** under the **Research Talent Hub (RTH-SPC)** scheme, which supports R&D posts at Science Park and Cyberport start-ups. The project runs as a multi-year programme with half-yearly progress reports to the Innovation and Technology Commission.
+
+I hold the funded **Gaming AI Researcher** post (2025–2027). I design and build the agents, game environments, measurement tools and analysis pipelines, and co-write the research reports.
+
+---
+
+## Hypotheses
+
+| | Hypothesis |
+|---|---|
+| **Main** | Turning traditional assessments into game environments can **improve the quality and depth of the data and participant engagement, without compromising validity**. |
+| **Sub-hypothesis** | Three characteristics matter most for a successful AGE: **(1) the game environment** (art, UX, immersion that takes attention off being assessed), **(2) the games and mechanics** (rules, objectives, scoring that produce real decisions), and **(3) the AI tools** that interpret play (multiple LLMs, mixture-of-agents, reflexion, anti-hallucination filters and similar). |
+| **Subsidiary** | A **standard method** for extracting and analysing data from AGEs can be developed that works across different kinds of assessment. |
+
+---
+
+## Workflow and method
+
+```mermaid
+flowchart LR
+    D[1 · Develop<br/>prototype AGE for one<br/>set of attributes] --> A[2 · Analyse<br/>game situations vs attributes<br/>compare AI techniques<br/>compare with questionnaire]
+    A -->|improve the 3 characteristics| D
+    A --> F[3 · Further prototypes<br/>soft skills, reasoning]
+    F --> G[4 · Generalise<br/>a reusable model for<br/>building AGEs]
+```
+
+1. **Develop** a first AGE for one set of attributes (personality, roughly MBTI / Big Five), with AI tools that extract signals from play.
+2. **Analyse** how game situations relate to the attributes, compare AI techniques and filters, and compare the results with a traditional questionnaire measuring the same thing. This sets the quality each of the three characteristics needs to reach the questionnaire's level (the "success threshold").
+3. **Repeat** with further prototypes for other attributes (for example communication, cooperation, working under pressure, or reasoning skills) to make the conclusions more robust.
+4. **Generalise** what works into a reusable process for building new AGEs.
+
+**Why LLM agents first?** A primed agent has no social-desirability bias, fatigue or test anxiety, can run many sessions in parallel, and any difference in behaviour comes from the priming. That makes it a clean first population for testing both the games and the measurement tools before human studies.
+
+---
+
+## How archetype priming works
+
+An **archetype** is a written persona that tells an LLM *who it is*, paired with the personality profile we expect it to produce.
+
+```yaml
+# archetype (simplified example)
+name: The Analyst
+priming_prompt: |
+  [5 paragraphs, second person: "You approach every situation through ..."]
+predicted_traits:      # Big Five / OCEAN, 0–100
+  openness: …
+  conscientiousness: …
+  extraversion: …
+  agreeableness: …
+  neuroticism: …
+```
+
+1. **Design the target.** In the archetype designer, set the five OCEAN sliders (with a live radar chart) for the personality you want.
+2. **Generate the persona.** An LLM writes five paragraphs: **thinking style, core values, communication style, decision-making and social preferences**. Each paragraph has influence weights per trait, so, for example, the decision-making paragraph leans on conscientiousness and neuroticism, and the social paragraph on extraversion and agreeableness. The result reads as a believable person, not a list of scores.
+3. **Prime the agent.** The persona becomes the agent's system prompt. The model, provider and temperature are configurable, so the same archetype can be tested across models.
+4. **Measure it twice.**
+   - **Questionnaire:** the agent answers each item in its own words. Each answer is embedded and compared with "strongly disagree" and "strongly agree" anchor statements (Semantic Similarity Rating), which gives a continuous trait score.
+   - **Games:** the agent faces scenes and choices (cooperate or defect, pick a class and companion, how to answer a dilemma) and must return a **structured decision with its reasoning**. Every choice, the reasoning, token use and cost are logged.
+5. **Compare** the measured profile and the in-game behaviour with the predicted profile, across repeated runs and different models.
+
+---
+
+## Expected outcomes
+
+- **More accurate, more engaging assessments:** game-based assessments whose data quality matches or beats the questionnaire they replace.
+- **A scalable model** for turning assessments into games across **education and recruitment**.
+- **Reusable measurement tools** for LLM psychometrics: SSR scoring, MCTS anchor optimisation and the cross-validation workflow.
+- **A research paper** (in preparation).
 
 ---
 
