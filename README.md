@@ -193,7 +193,7 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
 
 ## 🛠️ Engineering projects
 
-Control systems, machine learning, robotics and embedded design · BEng Mechatronic and Robotic Engineering (Sheffield) and MSc Innovative Design & Technology (HKU) · **source code is public**
+Control systems, machine learning, computer vision and embedded design · BEng Mechatronic and Robotic Engineering (Sheffield) and MSc Innovative Design & Technology (HKU) · **source code is public**
 
 <table>
   <tr>
@@ -226,26 +226,50 @@ Control systems, machine learning, robotics and embedded design · BEng Mechatro
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Lingks00/robot-arm-mobile-manipulator"><img src="assets/uni/robot-arm.jpg" alt="Mobile Robot Arm v1 and v2" /></a>
-      <p><b><a href="https://github.com/Lingks00/robot-arm-mobile-manipulator">Mobile Robot Arm: v1 → v2</a></b><br/>
-      Redesigned to be enclosed and balanced, with every component packaged, FEA stress-tested and rendered.</p>
-      <p><img src="https://img.shields.io/badge/CadQuery-374151?style=flat-square" /> <img src="https://img.shields.io/badge/FEA-2563EB?style=flat-square" /></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/arduino-burglar-alarm"><img src="assets/uni/burglar-alarm.jpg" alt="Arduino Burglar Alarm" /></a>
       <p><b><a href="https://github.com/Lingks00/arduino-burglar-alarm">Arduino Burglar Alarm</a></b><br/>
       Motion and door sensors, PIN control and lockout, built as a state machine.</p>
       <p><img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /></p>
     </td>
+    <td width="50%" valign="top">
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎨 Product design
+
+CAD, design for manufacture and assembly, and additive manufacturing · **CAD and source files are public**
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Lingks00/3-layer-nested-object"><img src="assets/design/3-layer-nested-object.jpg" alt="3-Layer Nested Object" /></a>
+      <p><b><a href="https://github.com/Lingks00/3-layer-nested-object">3-Layer Nested Object</a></b><br/>
+      Three captive layers printed as one piece, with no assembly. Designed in Fusion 360, rebuilt in CadQuery, and clearance-checked for FDM.</p>
+      <p><img src="https://img.shields.io/badge/Fusion_360-F57C00?style=flat-square" /> <img src="https://img.shields.io/badge/Additive_Manufacturing-7C3AED?style=flat-square" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Lingks00/robot-arm-mobile-manipulator"><img src="assets/uni/robot-arm.jpg" alt="Mobile Robot Arm v1 and v2" /></a>
+      <p><b><a href="https://github.com/Lingks00/robot-arm-mobile-manipulator">Mobile Robot Arm: v1 → v2</a></b><br/>
+      Redesigned to be enclosed and balanced, with every component packaged, FEA stress-tested and rendered.</p>
+      <p><img src="https://img.shields.io/badge/CadQuery-374151?style=flat-square" /> <img src="https://img.shields.io/badge/FEA-2563EB?style=flat-square" /></p>
+    </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Lingks00/aergo-plus"><img src="assets/design/aergo-plus.jpg" alt="ÆRGO+ design skill" /></a>
+      <p><b><a href="https://github.com/Lingks00/aergo-plus">ÆRGO+ Design Toolkit</a></b><br/>
+      My product-design lens toolkit (DFM, DfA, biomimicry, visceral design) packaged as a Claude skill, with a parametric worked example.</p>
+      <p><img src="https://img.shields.io/badge/Design_Methods-059669?style=flat-square" /> <img src="https://img.shields.io/badge/Claude_Skill-D97757?style=flat-square" /></p>
+    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/hormone-monitoring-implant"><img src="assets/uni/hormone-implant.jpg" alt="Hormone-Monitoring Implant" /></a>
       <p><b><a href="https://github.com/Lingks00/hormone-monitoring-implant">Hormone-Monitoring Implant</a></b><br/>
       Group design: a pill-sized NFC biosensor for real-time hormone monitoring.</p>
       <p><img src="https://img.shields.io/badge/Medical_Devices-DC2626?style=flat-square" /> <img src="https://img.shields.io/badge/Group_project-374151?style=flat-square" /></p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
