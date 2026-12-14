@@ -167,6 +167,55 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
 
 ---
 
+## 🎓 University projects
+
+<sub>BEng Mechatronic and Robotic Engineering · The University of Sheffield · <b>source code is public</b>; click a card to open the repo</sub>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Lingks00/svm-tool-wear-monitoring"><img src="assets/uni/svm-tool-wear.jpg" alt="Tool Wear Prediction with SVM" /></a>
+      <h4><a href="https://github.com/Lingks00/svm-tool-wear-monitoring">Tool Wear Prediction with SVM</a></h4>
+      <p>Dissertation: predicting cutting-tool wear from force, power and bending-moment signals; SVM vs. Random Forest vs. Naive Bayes.</p>
+      <p><img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" /> <img src="https://img.shields.io/badge/ML-7C3AED?style=flat-square" /></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Lingks00/3dof-helicopter-control"><img src="assets/uni/3dof-helicopter.jpg" alt="3-DOF Helicopter Control" /></a>
+      <h4><a href="https://github.com/Lingks00/3dof-helicopter-control">3-DOF Helicopter Control</a></h4>
+      <p>First-principles model, LQR with integral action and a Kalman filter, deployed in real time with LabVIEW.</p>
+      <p><img src="https://img.shields.io/badge/Simulink-E16737?style=flat-square" /> <img src="https://img.shields.io/badge/LabVIEW-FFDB00?style=flat-square" /></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Lingks00/ml-predictive-maintenance"><img src="assets/uni/ml-predictive-maintenance.jpg" alt="Machine-Failure Prediction" /></a>
+      <h4><a href="https://github.com/Lingks00/ml-predictive-maintenance">Machine-Failure Prediction</a></h4>
+      <p>Predictive maintenance: regression, learning curves, and SVM / decision tree / neural-network classifiers.</p>
+      <p><img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" /> <img src="https://img.shields.io/badge/Orange-F97316?style=flat-square" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Lingks00/robot-arm-mobile-manipulator"><img src="assets/uni/robot-arm.jpg" alt="Mobile Robot Arm (CAD)" /></a>
+      <h4><a href="https://github.com/Lingks00/robot-arm-mobile-manipulator">Mobile Robot Arm (CAD)</a></h4>
+      <p>5-servo arm with gripper on a wheeled base, designed in Fusion 360 and costed to about £23.</p>
+      <p><img src="https://img.shields.io/badge/Fusion_360-F57C00?style=flat-square&logo=autodesk&logoColor=white" /> <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" /></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Lingks00/arduino-burglar-alarm"><img src="assets/uni/burglar-alarm.jpg" alt="Arduino Burglar Alarm" /></a>
+      <h4><a href="https://github.com/Lingks00/arduino-burglar-alarm">Arduino Burglar Alarm</a></h4>
+      <p>PIR and door sensors, PIN arm and disarm, entry delay, lockout; a state machine on an Arduino Uno.</p>
+      <p><img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Lingks00/hormone-monitoring-implant"><img src="assets/uni/hormone-implant.jpg" alt="Hormone-Monitoring Implant" /></a>
+      <h4><a href="https://github.com/Lingks00/hormone-monitoring-implant">Hormone-Monitoring Implant</a></h4>
+      <p>Group biomedical design: a pill-sized NFC biosensor implant for real-time hormone monitoring.</p>
+      <p><img src="https://img.shields.io/badge/Medical_Devices-DC2626?style=flat-square" /> <img src="https://img.shields.io/badge/Group_project-374151?style=flat-square" /></p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 📫 Contact
 
 Happy to walk through any of these projects, including the private code, in an interview.
