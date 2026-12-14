@@ -193,50 +193,59 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
 
 ## 🛠️ Engineering projects
 
-Control systems, machine learning, robotics and embedded design · BEng Mechatronic and Robotic Engineering, The University of Sheffield · **source code is public**
+Control systems, machine learning, robotics and embedded design · BEng Mechatronic and Robotic Engineering (Sheffield) and MSc Innovative Design & Technology (HKU) · **source code is public**
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Lingks00/floorplan-furniture-detection"><img src="assets/uni/floorplan-detection.jpg" alt="AI Floor-Plan Furniture Detection" /></a>
+      <p><b><a href="https://github.com/Lingks00/floorplan-furniture-detection">AI Floor-Plan Furniture Detection</a></b><br/>
+      HKU capstone with Homie Living: detecting furniture in floor plans with YOLO vs Faster R-CNN, plus AI design-tool benchmarking.</p>
+      <p><img src="https://img.shields.io/badge/Computer_Vision-7C3AED?style=flat-square" /> <img src="https://img.shields.io/badge/YOLO-0EA5E9?style=flat-square" /></p>
+    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/svm-tool-wear-monitoring"><img src="assets/uni/svm-tool-wear.jpg" alt="Tool Condition Monitoring using Statistic Features-based Support Vector Machine Technique" /></a>
       <p><b><a href="https://github.com/Lingks00/svm-tool-wear-monitoring">Tool Condition Monitoring using Statistic Features-based Support Vector Machine Technique</a></b><br/>
       Predicting cutting-tool wear from machining signals; SVM vs. Random Forest vs. Naive Bayes.</p>
       <p><img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" /> <img src="https://img.shields.io/badge/Machine_Learning-7C3AED?style=flat-square" /></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/3dof-helicopter-control"><img src="assets/uni/3dof-helicopter.jpg" alt="3-DOF Helicopter Control" /></a>
       <p><b><a href="https://github.com/Lingks00/3dof-helicopter-control">3-DOF Helicopter Control</a></b><br/>
       LQR + Kalman filter designed in Simulink, run in real time on hardware with LabVIEW.</p>
       <p><img src="https://img.shields.io/badge/Simulink-E16737?style=flat-square" /> <img src="https://img.shields.io/badge/LabVIEW-FFDB00?style=flat-square" /></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/ml-predictive-maintenance"><img src="assets/uni/ml-predictive-maintenance.jpg" alt="Machine-Failure Prediction" /></a>
       <p><b><a href="https://github.com/Lingks00/ml-predictive-maintenance">Machine-Failure Prediction</a></b><br/>
       Predictive maintenance with regression, SVM, decision trees and neural networks.</p>
       <p><img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" /> <img src="https://img.shields.io/badge/Orange-F97316?style=flat-square" /></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/robot-arm-mobile-manipulator"><img src="assets/uni/robot-arm.jpg" alt="Mobile Robot Arm v1 and v2" /></a>
       <p><b><a href="https://github.com/Lingks00/robot-arm-mobile-manipulator">Mobile Robot Arm: v1 → v2</a></b><br/>
       Redesigned to be enclosed and balanced, with every component packaged, FEA stress-tested and rendered.</p>
       <p><img src="https://img.shields.io/badge/CadQuery-374151?style=flat-square" /> <img src="https://img.shields.io/badge/FEA-2563EB?style=flat-square" /></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/arduino-burglar-alarm"><img src="assets/uni/burglar-alarm.jpg" alt="Arduino Burglar Alarm" /></a>
       <p><b><a href="https://github.com/Lingks00/arduino-burglar-alarm">Arduino Burglar Alarm</a></b><br/>
       Motion and door sensors, PIN control and lockout, built as a state machine.</p>
       <p><img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/hormone-monitoring-implant"><img src="assets/uni/hormone-implant.jpg" alt="Hormone-Monitoring Implant" /></a>
       <p><b><a href="https://github.com/Lingks00/hormone-monitoring-implant">Hormone-Monitoring Implant</a></b><br/>
       Group design: a pill-sized NFC biosensor for real-time hormone monitoring.</p>
       <p><img src="https://img.shields.io/badge/Medical_Devices-DC2626?style=flat-square" /> <img src="https://img.shields.io/badge/Group_project-374151?style=flat-square" /></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
