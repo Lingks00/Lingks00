@@ -218,10 +218,10 @@ Control systems, machine learning, robotics and embedded design · BEng Mechatro
       <p><img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" /> <img src="https://img.shields.io/badge/Orange-F97316?style=flat-square" /></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Lingks00/robot-arm-mobile-manipulator"><img src="assets/uni/robot-arm.jpg" alt="Mobile Robot Arm" /></a>
-      <p><b><a href="https://github.com/Lingks00/robot-arm-mobile-manipulator">Mobile Robot Arm</a></b><br/>
-      5-servo arm and gripper on a wheeled base, designed in Fusion 360.</p>
-      <p><img src="https://img.shields.io/badge/Fusion_360-F57C00?style=flat-square&logo=autodesk&logoColor=white" /> <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" /></p>
+      <a href="https://github.com/Lingks00/robot-arm-mobile-manipulator"><img src="assets/uni/robot-arm.jpg" alt="Mobile Robot Arm v1 and v2" /></a>
+      <p><b><a href="https://github.com/Lingks00/robot-arm-mobile-manipulator">Mobile Robot Arm: v1 → v2</a></b><br/>
+      Redesigned to be enclosed and balanced, with every component packaged, FEA stress-tested and rendered.</p>
+      <p><img src="https://img.shields.io/badge/CadQuery-374151?style=flat-square" /> <img src="https://img.shields.io/badge/FEA-2563EB?style=flat-square" /></p>
     </td>
   </tr>
   <tr>
