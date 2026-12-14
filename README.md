@@ -163,6 +163,30 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <a href="https://github.com/Lingks00/aergo-plus"><img src="assets/aergo-plus/hero.png" alt="ÆRGO+ design skill" /></a>
+    </td>
+    <td width="55%" valign="top">
+      <h3><img src="assets/aergo-plus/logo.svg" width="22" /> <a href="https://github.com/Lingks00/aergo-plus">ÆRGO+</a></h3>
+      <p>An open-source <b>Claude skill for product design</b>: it reviews and redesigns physical products for <b>manufacture, assembly, aesthetics, ergonomics, biomimicry and sustainability</b>, then scores them.</p>
+      <ul>
+        <li>10-stage workflow, from opportunity and customer needs to a scorecard and redesign brief</li>
+        <li>DFM/DFA part-count audit, Norman's visceral, behavioural and reflective design, form vocabulary, Pugh and weighted concept selection</li>
+        <li>Worked example: <b>parametric CadQuery</b> redesign of my robot-arm links, with snap-in servos, one screw per joint and a bone-like truss (2.3 → 4.0 / 5)</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Claude-Skill-D97757" />
+        <img src="https://img.shields.io/badge/DFM%20%2F%20DFA-2563EB" />
+        <img src="https://img.shields.io/badge/CadQuery-374151" />
+      </p>
+      <p><a href="https://github.com/Lingks00/aergo-plus"><b>View the repo →</b></a><br/>
+      <sub>🔓 Open source (MIT). Install it in Claude Code or upload the skill zip to Claude.</sub></p>
+    </td>
+  </tr>
+</table>
+
 <!-- More projects will be added here -->
 
 ---
