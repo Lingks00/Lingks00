@@ -193,7 +193,7 @@ Currently **AI Game Researcher at AInt Games** (2024–present), where I lead th
 
 ## 🛠️ Engineering projects
 
-Control systems, machine learning, computer vision and embedded design · BEng Mechatronic and Robotic Engineering (Sheffield) and MSc Innovative Design & Technology (HKU) · **source code is public**
+Control systems, robotics, machine learning, computer vision and embedded design · BEng Mechatronic and Robotic Engineering (Sheffield) and MSc Innovative Design & Technology (HKU) · **source code is public**
 
 <table>
   <tr>
@@ -218,20 +218,24 @@ Control systems, machine learning, computer vision and embedded design · BEng M
       <p><img src="https://img.shields.io/badge/Simulink-E16737?style=flat-square" /> <img src="https://img.shields.io/badge/LabVIEW-FFDB00?style=flat-square" /></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Lingks00/quadcopter-path-planning-control"><img src="assets/uni/quadcopter-path-planning.jpg" alt="Quadcopter Path Planning and Control" /></a>
+      <p><b><a href="https://github.com/Lingks00/quadcopter-path-planning-control">Quadcopter Path Planning &amp; Control</a></b><br/>
+      Autonomous drone in simulation: RRT* plans the route around obstacles, and a reworked PID flight controller flies it.</p>
+      <p><img src="https://img.shields.io/badge/Simulink-E8590C?style=flat-square" /> <img src="https://img.shields.io/badge/RRT*-7C3AED?style=flat-square" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/ml-predictive-maintenance"><img src="assets/uni/ml-predictive-maintenance.jpg" alt="Machine-Failure Prediction" /></a>
       <p><b><a href="https://github.com/Lingks00/ml-predictive-maintenance">Machine-Failure Prediction</a></b><br/>
       Predictive maintenance with regression, SVM, decision trees and neural networks.</p>
       <p><img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" /> <img src="https://img.shields.io/badge/Orange-F97316?style=flat-square" /></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Lingks00/arduino-burglar-alarm"><img src="assets/uni/burglar-alarm.jpg" alt="Arduino Burglar Alarm" /></a>
       <p><b><a href="https://github.com/Lingks00/arduino-burglar-alarm">Arduino Burglar Alarm</a></b><br/>
       Motion and door sensors, PIN control and lockout, built as a state machine.</p>
       <p><img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /></p>
-    </td>
-    <td width="50%" valign="top">
     </td>
   </tr>
 </table>
